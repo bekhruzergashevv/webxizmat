@@ -1,0 +1,32 @@
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+DirectoryIndex page70784067.html
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} /robots.txt
+RewriteCond "%{DOCUMENT_ROOT}/robots_%{HTTP_HOST}.txt" -f
+RewriteRule ^(.*)$ robots_%{HTTP_HOST}.txt [NC,L]
+RewriteRule ^portfolio/bosh/sahifa$ page70784067.html [NC]
+RewriteRule ^portfolio/bosh/sahifa/$ page70784067.html [NC]
+
+RewriteRule ^xizmatlar$ page70784677.html [NC]
+RewriteRule ^xizmatlar/$ page70784677.html [NC]
+
+RewriteRule ^portfolio$ page70996311.html [NC]
+RewriteRule ^portfolio/$ page70996311.html [NC]
+
+RewriteRule ^narxlarimiz$ page70789661.html [NC]
+RewriteRule ^narxlarimiz/$ page70789661.html [NC]
+
+RewriteRule ^buyurtma_berish$ page70865623.html [NC]
+RewriteRule ^buyurtma_berish/$ page70865623.html [NC]
+
+RewriteRule ^nav$ page70741401.html [NC]
+RewriteRule ^nav/$ page70741401.html [NC]
+
+RewriteRule ^header$ page70741681.html [NC]
+RewriteRule ^header/$ page70741681.html [NC]
+
+

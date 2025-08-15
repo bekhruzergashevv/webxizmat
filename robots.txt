@@ -1,0 +1,17 @@
+User-Agent: *
+Disallow: /page70741401.html
+Disallow: /nav
+Disallow: /page70741681.html
+Disallow: /header
+Disallow: /tilda/form*
+Disallow: /tilda/rec*
+Disallow: /tilda/click*
+Disallow: /tilda/scroll*
+Disallow: /tilda/popup*
+Disallow: /tilda/cart*
+Disallow: /tilda/product*
+Disallow: /tilda/event*
+Disallow:
+
+
+Sitemap: http://webnix.uz/sitemap.xml
